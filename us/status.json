@@ -1,1 +1,0 @@
-{"checked_at": "2026-12-29T16:32:48+00:00", "expected_as_of": "2026-12-28", "product": "us", "publication_sha256": "1b566c2f446412efe3350d46d0d33d5f0baea742134a333218299c7e777da3f9", "publication_source_key": "60a2a70759f3759ff5854b61583556e1e1f3f0cee11202588962dc6f1b64d6fb", "published_as_of": "2026-12-24", "reason": "us_terminal_wait", "schema_version": "1.0", "status": "WAIT"}
